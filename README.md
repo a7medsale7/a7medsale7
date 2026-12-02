@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2636,50:3A5779,100:6C8DB0&height=200&section=header&text=Ahmed%20Mostafa%20Saleh&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Back-End%20Software%20Engineer%20%C2%B7%20.NET&descSize=18&descAlignY=60" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2636,50:3A5779,100:6C8DB0&height=200&section=header&text=Ahmed%20Mostafa%20Saleh&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Back-End%20Software%20Engineer%20%7C%20.NET&descSize=18&descAlignY=60" width="100%" alt="header"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1800&color=8FB3D9&center=true&vCenter=true&width=640&height=30&lines=Building+scalable+REST+APIs+with+C%23+and+ASP.NET+Core;Clean+Architecture+%7C+DDD+%7C+Tested+code;Growing+into+the+Salesforce+ecosystem;Open+to+junior+back-end+%2F+.NET+%2F+Salesforce+roles" alt="typing"/>
 
