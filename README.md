@@ -46,7 +46,7 @@
 | Project | What it is | Tech |
 |---|---|---|
 | [**HOOK**](https://github.com/a7medsale7/Hook) | Sustainable Fishing Ecosystem Platform (graduation project). API for React and Flutter clients: trip booking, marketplace, vote-gated complaint escalation, FishGuard AI regulation assistant (RAG + vector search), real-time notifications. 70%+ test coverage. | .NET 9, EF Core, SQL Server, MediatR, JWT, SignalR, Firebase, xUnit, Moq |
-| [**MalaebBooking**](https://github.com/a7medsale7/MalaebBooking) | Stadium booking REST API with Admin/Owner/Player roles, real-time availability, Hangfire workflows and email notifications. [Live API](https://malaeb-booking.runasp.net) | .NET 9, Clean Architecture, DDD, JWT, Hangfire, MailKit, Serilog |
+| [**MalaebBooking**](https://github.com/a7medsale7/MalaebBooking) | Stadium booking REST API with Admin/Owner/Player roles, real-time availability, Hangfire workflows and email notifications. | .NET 9, Clean Architecture, DDD, JWT, Hangfire, MailKit, Serilog |
 | [**Amore Sweets**](https://github.com/a7medsale7/Amore-Sweets-) | Full-stack e-commerce app: dynamic catalog, cart, transactional checkout, admin dashboard | ASP.NET Core MVC, EF Core, Identity, Bootstrap, SQL Server |
 | [**ITI Final Project**](https://github.com/a7medsale7/ITI-final-project) | Graduation project of the ITI upskilling program | ASP.NET Core, EF Core, Identity |
 
