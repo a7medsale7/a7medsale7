@@ -115,7 +115,7 @@
 
 <h2 align="center">💼 Experience</h2>
 
-- **Back-End Developer Intern, FunRock** (Nov 2026 - present): back-end development for games with .NET, in a remote game development team
+
 - **.NET Developer Trainee, i-Fikra Development** (Mar - Jun 2026): shipped features and helped migrate processes for the Egyptian Maritime Authority web app
 - **Back-End Engineer (ASP.NET), ITI Upskilling and Graduation Project** (Feb - Oct 2025): intensive ASP.NET training, ECPC contestant
 - **Front-End Engineer, career180** (Sep 2024 - Jan 2025) and **Orange Digital Center** training (2024)
