@@ -14,7 +14,7 @@
 
 <h2 align="center">👨‍💻 About me</h2>
 
-<p align="center">Computer and Information Science graduate (<b>GPA 3.66/4</b>) who builds scalable REST APIs with <b>C#, ASP.NET Core, EF Core and SQL Server</b>.<br/>I like Clean Architecture, tested code and maintainable systems.<br/>Right now I'm a Back-End Developer Intern at <b>FunRock</b> (games), and I'm growing into the <b>Salesforce</b> ecosystem (Admin skills in place, Developer path in progress).</p>
+<p align="center">Computer and Information Science graduate (<b>GPA 3.66/4</b>) who builds scalable REST APIs with <b>C#, ASP.NET Core, EF Core and SQL Server</b>.<br/>I like Clean Architecture, tested code and maintainable systems.<br/></p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
