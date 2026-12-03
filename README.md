@@ -14,7 +14,8 @@
 
 <h2 align="center">👨‍💻 About me</h2>
 
-<p align="center">Computer and Information Science graduate (<b>GPA 3.66/4</b>) who builds scalable REST APIs with <b>C#, ASP.NET Core, EF Core and SQL Server</b>.<br/>I like Clean Architecture, tested code and maintainable systems.<br/></p>
+<p align="center">Computer and Information Science graduate (<b>GPA 3.66/4</b>) who builds scalable REST APIs with <b>C#, ASP.NET Core, EF Core and SQL Server</b>.<br/>I like Clean Architecture, tested code and maintainable systems.<br/>Right now I'm a Back-End Developer Intern at <b>FunRock</b> (games), and I'm growing into the <b>Salesforce</b> ecosystem (Admin skills in place, Developer path in progress).
+</p>
 
 <h2 align="center">🛠️ Tech Stack</h2>
 
@@ -115,7 +116,7 @@
 
 <h2 align="center">💼 Experience</h2>
 
-
+- **Back-End Developer Intern, FunRock** (Nov 2026 - present): back-end development for games with .NET, in a remote game development team
 - **.NET Developer Trainee, i-Fikra Development** (Mar - Jun 2026): shipped features and helped migrate processes for the Egyptian Maritime Authority web app
 - **Back-End Engineer (ASP.NET), ITI Upskilling and Graduation Project** (Feb - Oct 2025): intensive ASP.NET training, ECPC contestant
 - **Front-End Engineer, career180** (Sep 2024 - Jan 2025) and **Orange Digital Center** training (2024)
